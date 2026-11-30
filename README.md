@@ -10,13 +10,13 @@
   <a href="https://buymeacoffee.com/petey1"><img src="https://img.shields.io/badge/buy%20me%20a-coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
 </p>
 
-## 🗼 [LocalTC](https://github.com/duckiest428/LocalTC)
+
+
 
 <a href="https://github.com/duckiest428/LocalTC">
-  <img src="https://raw.githubusercontent.com/duckiest428/LocalTC/master/docs/images/banner.svg" alt="LocalTC banner" width="100%">
+  <p align="center">
+  <img src="https://raw.githubusercontent.com/duckiest428/LocalTC/master/docs/images/banner.svg" alt="LocalTC banner" width="75%">
 </a>
-
-**Air traffic control for MSFS 2020 and 2024 that you can actually talk to.** Hold push-to-talk, make your call like a real pilot, and a controller answers, from clearance to the gate, with a copilot beside you on the intercom. It runs **on your PC, offline, for free**.
 
 <p align="center">
   <a href="https://github.com/duckiest428/LocalTC/releases/latest"><img src="https://img.shields.io/github/v/release/duckiest428/LocalTC?style=for-the-badge&color=2fbf71&label=latest" alt="Latest release"></a>
@@ -28,21 +28,6 @@
   <a href="https://localtc.tech"><b>🌐 localtc.tech</b></a> ·
   <a href="https://github.com/duckiest428/LocalTC/blob/master/CHANGELOG.md"><b>📝 What's new</b></a>
 </p>
-
-<details>
-<summary><b>📸 See it in action</b></summary>
-<br>
-<img src="https://raw.githubusercontent.com/duckiest428/LocalTC/master/docs/images/how-it-works.svg" alt="You speak, Whisper hears you on your PC, the ATC engine decides, a voice answers over the radio" width="100%">
-<img src="https://raw.githubusercontent.com/duckiest428/LocalTC/master/docs/images/radio.jpg" alt="The LocalTC radio log on a flight out of Vancouver" width="100%">
-<img src="https://raw.githubusercontent.com/duckiest428/LocalTC/master/docs/images/map.jpg" alt="The LocalTC live map with ATC zones" width="100%">
-</details>
-
-## 🛩️ Other projects
-
-| | | |
-|---|---|---|
-| 📊 **[Volanta Stats Viewer](https://github.com/duckiest428/Volanta-Stats-Viewer)** | 🎵 **[Mesh Player](https://github.com/duckiest428/Mesh-Player)** | 🌍 **[LightFS](https://github.com/duckiest428/LightFS)** |
-| Your stats from Volanta | Basically a better Apple Music | GeoFS wrapper for macOS |
 
 ## 📊 Stats
 
