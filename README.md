@@ -15,7 +15,7 @@
 
 <a href="https://github.com/duckiest428/LocalTC">
   <p align="center">
-  <img src="https://raw.githubusercontent.com/duckiest428/LocalTC/master/docs/images/banner.svg" alt="LocalTC banner" width="75%">
+  <img src="https://raw.githubusercontent.com/duckiest428/LocalTC/master/docs/images/banner.svg" alt="LocalTC banner" width="85%">
 </a>
 
 <p align="center">
