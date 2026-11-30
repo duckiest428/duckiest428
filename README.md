@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="DUCKIEST428: flight sim nerd, building LocalTC" width="100%">
+  <img src="assets/header.svg" alt="DUCKIEST: flight sim nerd, building LocalTC" width="100%">
 </p>
 
 <p align="center">

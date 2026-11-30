@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Duckiest428: flight sim nerd and the person behind LocalTC">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Duckiest: flight sim nerd and the person behind LocalTC">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1220"/>
@@ -38,7 +38,7 @@
   </g>
 
   <!-- left side text -->
-  <text x="70" y="128" class="title">DUCKIEST428</text>
+  <text x="70" y="128" class="title">DUCKIEST</text>
   <text x="72" y="170" class="sub">flight sim nerd · Swift &amp; Python · building LocalTC</text>
   
   <!-- radar scope -->
