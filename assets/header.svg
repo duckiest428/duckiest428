@@ -58,12 +58,5 @@
     </g>
   </g>
 
-  <!-- blips with data tags -->
-  <g fill="#5ff59b">
-    <g class="blip"><circle cx="1010" cy="110" r="4"/><text x="1018" y="104" class="lbl">DCK428 FL350</text></g>
-    <g class="blip b2"><circle cx="905" cy="205" r="3.5"/><text x="860" y="225" class="lbl">LTC060 ↑</text></g>
-    <g class="blip b3"><circle cx="1030" cy="215" r="3"/><text x="1000" y="240" class="lbl">SWIFT1</text></g>
-    <g class="blip b4"><circle cx="915" cy="95" r="3"/><text x="852" y="84" class="lbl">SIMBRF</text></g>
-  </g>
   <circle cx="960" cy="160" r="3" fill="#5ff59b"/>
 </svg>
